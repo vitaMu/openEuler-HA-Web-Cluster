@@ -1,0 +1,6 @@
+1 hostname     : portal-lb02.lab.local
+2 hostname     : portal-lb01.lab.local
+3 hostname     : portal-lb02.lab.local
+4 hostname     : portal-lb01.lab.local
+5 hostname     : portal-lb02.lab.local
+6 hostname     : portal-lb01.lab.local

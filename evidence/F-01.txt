@@ -1,0 +1,11 @@
+LB01:
+    inet 192.168.29.100/24 scope global secondary ens160:vip
+LB02:
+NO_VIP
+ARPING:
+ARPING 192.168.29.100 from 192.168.29.41 ens160
+Unicast reply from 192.168.29.100 [00:0C:29:A1:1B:39]  0.910ms
+Unicast reply from 192.168.29.100 [00:0C:29:A1:1B:39]  1.061ms
+Unicast reply from 192.168.29.100 [00:0C:29:A1:1B:39]  1.315ms
+Sent 3 probes (1 broadcast(s))
+Received 3 response(s)

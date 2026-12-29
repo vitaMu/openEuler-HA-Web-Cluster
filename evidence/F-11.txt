@@ -1,0 +1,8 @@
+Fri Dec 11 12:27:19 PM CST 2026
+portal-lb01.lab.local
+    inet 192.168.29.21/24 brd 192.168.29.255 scope global noprefixroute ens160
+---
+Fri Dec 11 12:27:19 PM CST 2026
+portal-lb02.lab.local
+    inet 192.168.29.22/24 brd 192.168.29.255 scope global noprefixroute ens160
+    inet 192.168.29.100/24 scope global secondary ens160:vip

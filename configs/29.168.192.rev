@@ -1,0 +1,12 @@
+$TTL 300
+@   IN  SOA portal-db01.lab.local. admin.portal.edu.cn. (
+            2026121101
+            3600
+            900
+            604800
+            300 )
+    IN  NS  portal-db01.lab.local.
+21  IN  PTR portal-lb01.lab.local.
+22  IN  PTR portal-lb02.lab.local.
+41  IN  PTR portal-db01.lab.local.
+100 IN  PTR www.portal-g29.portal.edu.cn.

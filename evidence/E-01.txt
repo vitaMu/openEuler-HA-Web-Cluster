@@ -1,0 +1,25 @@
+Fri Dec 11 12:03:14 PM CST 2026
+=== Batch 1: 20 requests under normal round-robin ===
+01 12:03:14.893 portal-lb01.lab.local
+02 12:03:14.905 portal-lb02.lab.local
+03 12:03:14.918 portal-lb01.lab.local
+04 12:03:14.932 portal-lb02.lab.local
+05 12:03:14.946 portal-lb01.lab.local
+06 12:03:14.958 portal-lb02.lab.local
+07 12:03:14.971 portal-lb01.lab.local
+08 12:03:14.984 portal-lb02.lab.local
+09 12:03:14.996 portal-lb01.lab.local
+10 12:03:15.008 portal-lb02.lab.local
+11 12:03:15.021 portal-lb01.lab.local
+12 12:03:15.033 portal-lb02.lab.local
+13 12:03:15.045 portal-lb01.lab.local
+14 12:03:15.058 portal-lb02.lab.local
+15 12:03:15.071 portal-lb01.lab.local
+16 12:03:15.083 portal-lb02.lab.local
+17 12:03:15.095 portal-lb01.lab.local
+18 12:03:15.106 portal-lb02.lab.local
+19 12:03:15.118 portal-lb01.lab.local
+20 12:03:15.130 portal-lb02.lab.local
+--- Batch 1 Distribution Summary ---
+     10 portal-lb01.lab.local
+     10 portal-lb02.lab.local

@@ -1,0 +1,35 @@
+Fri Dec 11 12:27:03 PM CST 2026
+t0_stop_cmd=12:27:03.308
+lb01_vip_gone=12:27:04.361
+    inet 192.168.29.21/24 brd 192.168.29.255 scope global noprefixroute ens160
+---
+lb02_vip_present=12:27:04.292
+    inet 192.168.29.22/24 brd 192.168.29.255 scope global noprefixroute ens160
+    inet 192.168.29.100/24 scope global secondary ens160:vip
+---PROBE---
+12:27:01.754 seq=01 http=200 backend=portal-lb01.lab.local
+12:27:02.271 seq=02 http=200 backend=portal-lb02.lab.local
+12:27:02.788 seq=03 http=200 backend=portal-lb01.lab.local
+12:27:03.303 seq=04 http=200 backend=portal-lb02.lab.local
+12:27:03.822 seq=05 http=200 backend=portal-lb01.lab.local
+12:27:04.342 seq=06 http=000000 backend=portal-lb01.lab.local
+12:27:05.854 seq=07 http=200 backend=portal-lb02.lab.local
+12:27:06.372 seq=08 http=200 backend=portal-lb01.lab.local
+12:27:06.889 seq=09 http=200 backend=portal-lb02.lab.local
+12:27:07.406 seq=10 http=200 backend=portal-lb01.lab.local
+12:27:07.921 seq=11 http=200 backend=portal-lb02.lab.local
+12:27:08.437 seq=12 http=200 backend=portal-lb01.lab.local
+12:27:08.955 seq=13 http=200 backend=portal-lb02.lab.local
+12:27:09.469 seq=14 http=200 backend=portal-lb01.lab.local
+12:27:09.986 seq=15 http=200 backend=portal-lb02.lab.local
+12:27:10.503 seq=16 http=200 backend=portal-lb01.lab.local
+12:27:11.021 seq=17 http=200 backend=portal-lb02.lab.local
+12:27:11.537 seq=18 http=200 backend=portal-lb01.lab.local
+12:27:12.057 seq=19 http=200 backend=portal-lb02.lab.local
+12:27:12.575 seq=20 http=200 backend=portal-lb01.lab.local
+12:27:13.091 seq=21 http=200 backend=portal-lb02.lab.local
+12:27:13.605 seq=22 http=200 backend=portal-lb01.lab.local
+12:27:14.123 seq=23 http=200 backend=portal-lb02.lab.local
+12:27:14.643 seq=24 http=200 backend=portal-lb01.lab.local
+12:27:15.164 seq=25 http=200 backend=portal-lb02.lab.local
+12:27:15.680 seq=26 http=200 backend=portal-lb01.lab.local
