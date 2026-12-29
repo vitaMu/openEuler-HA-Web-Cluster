@@ -44,6 +44,7 @@ HAProxy 3.0 (Round-Robin + /healthz.php Active Check)
 openEuler-HA-Web-Cluster/
 ├── README.md                                        # 项目总览
 ├── docs/
+│   ├── VMWARE_SETUP.md                              # VMware 3 节点虚拟化规格、VMnet2 组网与复现避坑指南
 │   ├── Q01-openEuler-HA-Web-Cluster-Report.md       # 完整 9 章技术与验证报告（Markdown 版）
 │   └── Q01-openEuler-HA-Web-Cluster-Report.pdf      # 完整技术与验证报告（PDF 脱敏版）
 ├── scripts/                                         # 全套自动化离线部署与配置脚本
@@ -70,4 +71,5 @@ openEuler-HA-Web-Cluster/
 ## 安全与使用说明
 
 - 仓库内所有部署脚本、PHP 代码及配置文件中的数据库口令、运维口令及 VRRP 认证密钥均已替换为 `<..._PASSWORD>` / `<VRRP_AUTH_PASS>` 占位符，复用部署前请按实际环境替换。
+- 如需从零搭建 3 台虚拟机底座与 `VMnet2` 纯内网环境，请先阅读 [VMware 虚拟机与组网复现指南](docs/VMWARE_SETUP.md)。
 - 详细部署步骤、故障排查记录与全链路验证数据请阅读 [技术实操报告](docs/Q01-openEuler-HA-Web-Cluster-Report.md)。
